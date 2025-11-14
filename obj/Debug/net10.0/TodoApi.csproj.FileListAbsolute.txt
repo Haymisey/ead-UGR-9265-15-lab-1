@@ -47,3 +47,4 @@ C:\Users\hayma\OneDrive\Desktop\EAD-Lab\TodoApi\obj\Debug\net10.0\refint\TodoApi
 C:\Users\hayma\OneDrive\Desktop\EAD-Lab\TodoApi\obj\Debug\net10.0\TodoApi.pdb
 C:\Users\hayma\OneDrive\Desktop\EAD-Lab\TodoApi\obj\Debug\net10.0\TodoApi.genruntimeconfig.cache
 C:\Users\hayma\OneDrive\Desktop\EAD-Lab\TodoApi\obj\Debug\net10.0\ref\TodoApi.dll
+C:\Users\hayma\OneDrive\Desktop\EAD-Lab\TodoApi\obj\Debug\net10.0\TodoApi.sourcelink.json
